@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Status Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="dashboard">
+        <h1>Hero Status Dashboard</h1>
+        <p class="subtitle">Monitor your hero's status and abilities.</p>
+
+        <section class="hero-card">
+            <div class="hero-icon">🦸</div>
+
+            <h2 id="heroName">Spider-Hero</h2>
+
+            <p id="heroStatus" class="status">
+                Status: Resting at base
+            </p>
+
+            <div class="power-section">
+                <div class="power-info">
+                    <span>Power Level</span>
+                    <span id="powerText">100%</span>
+                </div>
+
+                <div class="power-bar">
+                    <div id="powerFill" class="power-fill"></div>
+                </div>
+            </div>
+
+            <p id="message" class="message">
+                Your hero is ready for action!
+            </p>
+
+            <div class="buttons">
+                <button id="deployBtn" class="deploy">
+                    Deploy to Battle
+                </button>
+
+                <button id="surgeBtn" class="surge">
+                    Power Surge
+                </button>
+
+                <button id="resetBtn" class="reset">
+                    Stand Down (Reset)
+                </button>
+            </div>
+        </section>
+
+        <footer>
+            <p>Hero Command Center | Project 2</p>
+        </footer>
+    </main>
+
+</body>
+</html>
