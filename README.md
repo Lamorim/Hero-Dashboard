@@ -1,1 +1,2 @@
 # Hero-Dashboard
+Developed an interactive web dashboard that allows users to manage a superhero's status and power level through dynamic controls. Implemented JavaScript event handling and DOM manipulation to update the hero's status, activate a power surge, and reset the dashboard using interactive buttons. Designed a clean, responsive interface with HTML and CSS to create an engaging user experience.
